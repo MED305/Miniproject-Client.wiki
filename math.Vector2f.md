@@ -7,6 +7,12 @@ Vector2f describes a 2D vector with a magnitude and direction. Vectors is primar
 | **`Vector2f()`**<br> Creates a vector with a magnitude and direction of zero (0, 0).| 
 | **`Vector2f(float a, float b)`**<br> Creates a vector with a magnitude and direction of the arguments (a, b).|
 
+### Fields
+| Type | Description |
+|:--------------|:--------------|
+| `public float` | **`x`** <br> The magnitude of the vector. |
+| `public float` | **`y`** <br> The direction of the vector. |
+
 ### Public methods
 | Returns | Field and Description |
 |:--------------|:--------------|
