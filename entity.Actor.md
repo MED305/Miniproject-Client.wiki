@@ -9,9 +9,11 @@ An abstract class which represents a character that can act.
 ### Fields
 | Type | Description |
 |:--------------|:--------------|
-| ```java 
+| 
+```java 
 protected final int
-``` | **`UP, DOWN, LEFT, RIGHT`** <br> Tracks the current direction input. |
+``` 
+| **`UP, DOWN, LEFT, RIGHT`** <br> Tracks the current direction input. |
 | `protected int`     | **`currentAnimation`** <br> Tracks the current animation frame. |
 | `protected int`     | **`attackSpeed`** <br> The actors attack speed or fire rate.  |
 | `protected boolean` | **`movingUp, movingDown, movingLeft, movingRight, isAttacking`** <br> Tracks state of the Actor. |
