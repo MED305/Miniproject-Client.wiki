@@ -13,4 +13,6 @@ Vector2f describes a 2D vector with a magnitude and direction. Vectors is primar
 | boolean       | **`equals(Vector2f other)`** <br> Compares the current vector object with another vector and returns true if their magnitude and direction have the same values|
 | static double | **`distance(Vector2f a, Vector2f b)`** <br> Compares two vector objects and returns the distance between the two as a double |
 | void          | **`normalize()`** <br> Normalizes the current vector so that its magnitude and direction fall between 0 and 1 |
+| Vector2f      | **`add(Vector2f other)`** <br> Produces a new vector with magnitude and direction equal to the sum of the current vector object and another vector object  |
+
 
