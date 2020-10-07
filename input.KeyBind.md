@@ -14,11 +14,11 @@ Vector2f describes a 2D vector with a magnitude and direction. Vectors is primar
 | `int `       | **`getKeyDown()`** <br> Returns the key that is currently bound to the down action. |
 | `int `       | **`getKeyRight()`** <br> Returns the key that is currently bound to the right action. |
 | `int `       | **`getKeyShoot()`** <br> Returns the key that is currently bound to the shoot action. |
-| `void`       | **`setKeyUp()`** <br> Binds the argument as the new key for the up action. |
-| `void`       | **`setKeyDown()`** <br> Binds the argument as the new key for the down action. |
-| `void`       | **`setKeyRight()`** <br> Binds the argument as the new key for the right action. |
-| `void`       | **`setKeyLeft()`** <br> Binds the argument as the new key for the left action. |
-| `void`       | **`setKeyShoot()`** <br> Binds the argument as the new key for the shoot action. |
+| `void`       | **`setKeyUp(int a)`** <br> Binds the argument as the new key for the up action. |
+| `void`       | **`setKeyDown(int a)`** <br> Binds the argument as the new key for the down action. |
+| `void`       | **`setKeyRight(int a)`** <br> Binds the argument as the new key for the right action. |
+| `void`       | **`setKeyLeft(int a)`** <br> Binds the argument as the new key for the left action. |
+| `void`       | **`setKeyShoot(int a)`** <br> Binds the argument as the new key for the shoot action. |
 
 
 
