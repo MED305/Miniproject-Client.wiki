@@ -11,7 +11,7 @@ Vector2f describes a 2D vector with a magnitude and direction. Vectors is primar
 ### Public methods
 | Modifier and Type | Field and Description |
 |:--------------|:--------------|
-| boolean       | equals(Vector2f other) <br> Compares 2 vector objects and returns true if their magnitude and direction have the same values|
+| boolean       | **`equals(Vector2f other)`** <br> Compares 2 vector objects and returns true if their magnitude and direction have the same values|
 | col 2 is      | centered      |
 | zebra stripes | are neat      |
 
