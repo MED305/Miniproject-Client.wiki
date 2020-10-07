@@ -10,12 +10,12 @@ An abstract class which represents a character that can act.
 | Type | Description |
 |:--------------|:--------------|
 | `protected final int` | **`UP, DOWN, LEFT, RIGHT`** <br> Tracks the current direction input. |
-| protected int     | **`currentAnimation`** <br> Tracks the current animation frame. |
-| protected int     | **`attackSpeed`** <br> The actors attack speed or fire rate.  |
-| protected boolean | **`movingUp, movingDown, movingLeft, movingRight, isAttacking`** <br> Tracks state of the Actor. |
-| protected float   | **`maxSpeed, acceleration, deacceleration`** <br> The maximum velocity the actor can move at. |
-| protected float   | **`acceleration, deacceleration`** <br> The rate at which changes in velocity can occur. |
-| protected Vector2f| **`position, direction`** <br> Describes the current position and direction. Movement occurs when they are added together. |
+| `protected int`     | **`currentAnimation`** <br> Tracks the current animation frame. |
+| `protected int`     | **`attackSpeed`** <br> The actors attack speed or fire rate.  |
+| `protected boolean` | **`movingUp, movingDown, movingLeft, movingRight, isAttacking`** <br> Tracks state of the Actor. |
+| `protected float`   | **`maxSpeed, acceleration, deacceleration`** <br> The maximum velocity the actor can move at. |
+| `protected float `  | **`acceleration, deacceleration`** <br> The rate at which changes in velocity can occur. |
+| `protected Vector2f`| **`position, direction`** <br> Describes the current position and direction. Movement occurs when they are added together. |
 
 
 
