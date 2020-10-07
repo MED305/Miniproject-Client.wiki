@@ -5,11 +5,13 @@ Vector2f describes a 2D vector with a magnitude and direction. Vectors is primar
 `
     public Vector2f()
 `
+
 Creates a default Vector2f with magnitude and direction of zero (0, 0)
 
 `
-    public Vector2f(arg a, arg b) {
+    public Vector2f(arg a, arg b)
 `
+
 Creates a Vector2f with magnitude and direction of the arguments (a, b)
 
 
