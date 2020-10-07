@@ -5,8 +5,8 @@ Vector2f describes a 2D vector with a magnitude and direction. Vectors is primar
 ### Constructer Summary
 | Constructers  |
 |:--------------|
-| **Vector2f()**<br> Creates a vector with a magnitude and direction of zero (0, 0)| 
-| **Vector2f(float a, float b)**<br> Creates a vector with a magnitude and direction of the arguments (a, b)|
+| **`Vector2f()`**<br> Creates a vector with a magnitude and direction of zero (0, 0)| 
+| **`Vector2f(float a, float b)`**<br> Creates a vector with a magnitude and direction of the arguments (a, b)|
 
 ### Public methods
 | Modifier and Type | Field and Description |
