@@ -15,7 +15,7 @@ An abstract class which represents a character that can act.
 | `protected boolean` | **`movingUp, movingDown, movingLeft, movingRight, isAttacking`** <br> Tracks state of the Actor. |
 | `protected float`   | **`maxSpeed, acceleration, deacceleration`** <br> The maximum velocity the actor can move at. |
 | `protected float `  | **`acceleration, deacceleration`** <br> The rate at which changes in velocity can occur. |
-| `protected` <span style="font-family: monospace">[Vector2f](https://github.com/MED305/Miniproject-Client/wiki/math.Vector2f)</span>| **`position, direction`** <br> Describes the current position and direction. Movement occurs when they are added together. |
+| `protected` <span style="font-family: monospace">[Vector2f]</span>(https://github.com/MED305/Miniproject-Client/wiki/math.Vector2f)| **`position, direction`** <br> Describes the current position and direction. Movement occurs when they are added together. |
 
 
 
