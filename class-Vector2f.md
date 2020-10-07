@@ -7,6 +7,11 @@ Vector2f describes a 2D vector with a magnitude and direction. Vectors is primar
         this.x = 0.0f;
         this.y = 0.0f;
     }
+    
+    public Vector2f(float c_x, float c_y) {
+        this.x = c_x;
+        this.y = c_y;
+    }
 ``
 
 
