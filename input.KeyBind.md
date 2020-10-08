@@ -4,7 +4,7 @@ A profile to store and retrieve keybindings for the current player.
 ### Constructer Summary
 | Constructers  |
 |:--------------|
-| **`KeyBind()`**<br> Creates a new keybinding profile with the standard keys being WASD for movement and spacebar for shooting.| 
+| **`KeyBind()`**<br> Creates a new keybinding profile with the standard keys being WASD for movement and SPACE for shooting.| 
 
 ### Public methods
 | Returns | Field and Description |
