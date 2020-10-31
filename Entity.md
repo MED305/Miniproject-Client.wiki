@@ -18,5 +18,16 @@ An abstract class which represents an entity on the screen.
 | `protected Vector2`   | **`position`** <br> Determines the Entity's position in 2D space. |
 | _DEPRECIATED_ `protected float`  | **`xPosition, yPosition`** <br> Determines the Entity's position in 2D space. |
 
+### Public methods
+| Returns | Field and Description |
+|:--------------|:--------------|
+| `abstract void`       | **`update()`** <br> Is called once every frame. |
+| `abstract void`       | **`collision()`** <br> Is called when objects collide. |
+| `void`       | **`remove()`** <br> Adds the entity to the garbage which removes it on the subsequent frame. |
+| `Rectangle`       | **`getCollisionBox(int a)`** <br> Returns the collisionBox of the entity. |
+
+
+
+
 
 
