@@ -1,5 +1,6 @@
 ### `public abstract class Entity`
 `main.java.entity`
+
 An abstract class which represents an entity on the screen.
 
 ### Constructer Summary
