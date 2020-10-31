@@ -1,5 +1,5 @@
 ### `public abstract class Entity`
-An abstract class which represents an entity on the screen that can act. 
+An abstract class which represents an entity on the screen.
 
 ### Constructer Summary
 | Constructers  |
