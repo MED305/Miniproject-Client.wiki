@@ -1,10 +1,10 @@
-### `public abstract class Actor`
-An abstract class which represents a character that can act. 
+### `public abstract class Entity`
+An abstract class which represents an entity on the screen that can act. 
 
 ### Constructer Summary
 | Constructers  |
 |:--------------|
-| **`Actor()`**<br> Creates a new actor with the default information.| 
+| **`Actor(Spritebatch, Textureatlas)`**<br> Creates a new actor with the default information.| 
 
 ### Fields
 | Type | Description |
