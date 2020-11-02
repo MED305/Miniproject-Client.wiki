@@ -16,7 +16,7 @@ A class which represents and evil zombie which follows and tries to hit the clos
 ### Public methods
 | Returns | Field and Description |
 |:--------------|:--------------|
-| `Inheritance` | Inherits `update()` and `remove()` from parent. |
+| `Inheritance` | Inherits `update()` and `collision()` from parent. |
 
 
 
