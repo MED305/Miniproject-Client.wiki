@@ -1,22 +1,14 @@
 ### `public class Main extends ApplicationAdapter`
 `main.java.main`
 
-The main class meant to string everything together. In LibGDX the main class represents the Lwjgl application
+The main class meant to string everything together. The 3 methods of the Main class are called at different times. The class is automatically instantiated when the LwjglApplication is created in the main() method of the DesktopLauncher class. 
 
 ### Fields
 | Type | Description |
 |:--------------|:--------------|
-| `static public` | **`ArrayList<Entity> entities`** <br> |
-| `static public`     | **`ArrayList<Entity> garbage`** <br>  |
-| `static public`     | **`ArrayList<Enemy> enemies`** <br>  |
-| `public`     | **`TiledMap map`** <br>Creates a tile map from the imported functionality of TiledMaps  |
-| `public `       | **``** <br> |
-| ``       | **``** <br> |
-| ``       | **``** <br> |
-| ``       | **``** <br> |
-| ``       | **``** <br> |
-| ``       | **``** <br> |
-| ``       | **``** <br> |
+| `static public` | **`ArrayList<Entity> entities`** <br> Contains all "active" entities in the scene. Entities in this list have their sprites drawn to the screen and check for collision with other objects.|
+| `static public` | **`ArrayList<Entity> garbage`** <br> Contains all entities which are to be removed. Entities in this list are removed from the entities list after their update step.|
+| `static public` | **`ArrayList<Enemy> enemies`** <br> Contains all enemies in a scene.|
 
 
 ### Public methods
