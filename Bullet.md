@@ -16,7 +16,7 @@ A class which shows a moving bullet on the screen fired by a PlayerActor or a Gu
 ### Public methods
 | Returns | Field and Description |
 |:--------------|:--------------|
-| `Inheritance` | Inherits `update()` and `remove()` from parent. |
+| `Inheritance` | Inherits `update()` and `collision()` from parent. |
 
 
 
