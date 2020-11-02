@@ -12,11 +12,15 @@ A class which represents and evil zombie which follows and tries to hit the clos
 | Type | Description |
 |:--------------|:--------------|
 | `Inheritance` | Inherits `batch`, `atlas`, `sprite`, `collisionBox` and `location` from parent. |
+| `private PlayerActor` | **`target`** <br> The current target. |
+| `private float` | **`speed`** <br> The speed at which `this` moves across the screen. | 
+
 
 ### Public methods
 | Returns | Field and Description |
 |:--------------|:--------------|
 | `Inheritance` | Inherits `update()` and `collision()` from parent. |
+| `public void` | **`update()`** <br> Is called once every frame. Moves `this` towards its `target` at a its `speed`. |
 
 
 
