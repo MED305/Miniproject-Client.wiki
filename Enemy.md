@@ -17,7 +17,7 @@ A class which represents and evil zombie which follows and tries to hit the clos
 | Returns | Field and Description |
 |:--------------|:--------------|
 | `Inheritance` | Inherits `update()` and `collision()` from parent. |
-| `public` | Inherits `update()` and `collision()` from parent. |
+| `public` | **`update()`** <br> Is called once every frame. Moves `this` closer to the `target` |
 
 
 
