@@ -1,7 +1,7 @@
 ### `public class PickUp extends Entity`
 `main.java.entity.PickUp`
 
-An abstract class which represents a Pick up on the screen.
+A Public class which represents a Pick up on the screen.
 
 ### Constructer Summary
 | Constructers  |
