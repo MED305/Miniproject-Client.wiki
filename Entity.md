@@ -6,7 +6,7 @@ An abstract class which represents an entity on the screen.
 ### Constructer Summary
 | Constructers  |
 |:--------------|
-| **`Actor(Spritebatch c_batch, Textureatlas c_atlas)`**<br> Creates a new actor with the default information.| 
+| **`Entity(Spritebatch c_batch, Textureatlas c_atlas)`**<br> Creates a new actor with the default information.| 
 
 ### Fields
 | Type | Description |
@@ -25,6 +25,8 @@ An abstract class which represents an entity on the screen.
 | `abstract void`       | **`collision()`** <br> Is called when objects collide. |
 | `void`       | **`remove()`** <br> Adds the entity to the garbage which removes it on the subsequent frame. |
 | `Rectangle`       | **`getCollisionBox(int a)`** <br> Returns the collisionBox of the entity. |
+| `public void`       | **`setCollisionSize(float xSize, float ySize)`** <br> Sets the size of the collision box. |
+
 
 
 
