@@ -6,7 +6,7 @@ A class which represents and evil zombie which follows and tries to hit the clos
 ### Constructer Summary
 | Constructers  |
 |:--------------|
-| **`Bullet(Spritebatch c_batch, Textureatlas c_atlas, PlayerActor c_player, float deltaTime)`**<br> Creates a bullet at the c_players location which flies towards the mouse cursor.| 
+| **`Bullet(Spritebatch c_batch, Textureatlas c_atlas)`**<br> Creates an enemy at a location which starts moving towards a player. | 
 
 ### Fields
 | Type | Description |
