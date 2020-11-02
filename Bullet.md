@@ -1,7 +1,7 @@
 ### `public class Bullet extends Entity`
 `main.java.entity`
 
-A class which shows a moving bullet on the screen fire by a PlayerActor or a Guest.
+A class which shows a moving bullet on the screen fired by a PlayerActor or a Guest.
 
 ### Constructer Summary
 | Constructers  |
