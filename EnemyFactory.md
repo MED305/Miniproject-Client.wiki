@@ -6,7 +6,7 @@ A class which spawns `Enemy` class entities in the game.
 ### Constructer Summary
 | Constructers  |
 |:--------------|
-| **`EnemyFactory(Spritebatch c_batch, Textureatlas c_atlas, float c_x, float c_y)`**<br> Creates an entity at c_x, and c_y. | 
+| **`EnemyFactory(Spritebatch c_batch, Textureatlas c_atlas, float c_x, float c_y)`**<br> Creates an `EnemyFactory` at c_x, and c_y. | 
 
 ### Fields
 | Type | Description |
