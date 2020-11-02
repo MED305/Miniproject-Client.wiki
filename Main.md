@@ -15,7 +15,7 @@ The main class meant to string everything together. The 3 methods of the Main cl
 | Returns | Field and Description |
 |:--------------|:--------------|
 | `Inheritance`       | This class inherits `create()`, `render()` and `dispose()` from its parent. |
-| `public`| **`creat()`** <br> Is run once when the LwjglApplication is created.|
+| `public`| **`create()`** <br> Is run once when the LwjglApplication is created.|
 | `public`| **`render()`** <br> Is run once on every new frame. |
 | `public`| **`dispose()`** <br> Is run once when the program exits.|
 
