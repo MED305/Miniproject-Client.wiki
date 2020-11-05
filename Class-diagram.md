@@ -1,2 +1,1 @@
-Class Diagram: ![Main](https://imgur.com/tjBjpjH)
-![Entity](https://imgur.com/xbM59tu)
+Class Diagram: https://imgur.com/a/3Tuf1c9
